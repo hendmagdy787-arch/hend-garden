@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="حديقة المعلمة هند">
+<meta name="theme-color" content="#0e8f7e">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEZ0lEQVR4nO3b0VHcQBBFUeHyN87HKZATKRCNUyAfZ+CPdWEM+5aVNNPzuvue8r+lmavWLCwPjy/PG3DNt9UXAF/EAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiOM/v3/+Wn0JRogDEnH8cxkbDI83xAGJOP56PzAYHhfEAYk4to1RIRDHdeSyEQduIA45JBgexAGpexyMhxu6x3Fb83Rax9F877/UOo57dA6IOCD1jeP+kdB2ePSNA19qGkfbYbBL0zj26hlTxzh67vQBHeM4pmFSxAGpXRwNB8Bh7eI4o1tYveLotrsn9YrjvFZ5NYqj1b4O0SgO7NUljoFjo88E6hIHDiCOI5oMjxZxNNnL4VrEgWPqxzFpbHSYRvXjwGHF45j6fJcfHsXjwBnEcUrt4VE5jto7F6ByHDipbBxhY6PwfCobB86rGUfw01x1eNSMA0N8X30Bu3k+pvdc1Y/Xp4ArGcgrDs+NHyVdQHFx1N74UawCGhMHGx8pLKAxB1KrYYhR2zHs0wp9mBi4ESM/ytLHcmO3YPCB9HJxHEHizXgyp/wQjBESbNKCz/oJKX2EmbfUE398Th8Bpi7y3N+t0MdUs5d3+i/e6GOSgIWN+PE5H2HGCnve4n5lzwgZInIZQ7/PQR8nBS9g9Jd96OOw+KVb8E0w+jhgyaKt+ZogfeyyarmWfROMjzD3WPsULf6CMSPkhuWLs/7b58uXwJPDsqyPY/NYCCsmC2IRx2azHA58lsIljs1pURayWgSvv1vp/BHGKosLo8nxxnCZZvO8Zcc4NtfFmsT2Zk3j2IyXbCzn2/SNY/NeuCHMb9A6js1++c7wvzWvTytX1fsI45/FhfvkeJNlQb+U6EbSxLGlWlYl1y1kimPLtrgfpLv4ZHEgEnFAShZH6s8s6S4+WRyIRByQiANSpjjSvbM/y3ULmeJAMOKARByQ0sSR6219Q6IbSRMH4hEHJOKAlCOORO/pe2S5nRxxYAnigEQckIgDUoI4shzfdklxUwniwCrEAYk4ILnHEflu/vH6dPkX89/5Hzvc44jxoYl0f300CXFcTyFyhNhK8Ff283y5/fX+wH+Xh8eX59XXIM3blQNTYdLFOM+ndq+Vw+8L512cpFccJze420Gky5lj4Kb2OYjUnxyTHvcOI8T3QHr+0YzZvyzXeUDZyRG24oUPIgXPHEu2quRBpNTkWP4QFxshpmeOvY+g265kv/6LCpPDcGWXz7AhcsdhvgfO13aPrAfSLOue+qDqeOa4vZRZsvgs3X0le60YruD90l18mtdKupW9KtdbJkEcNbJ4L0sidmeO90tWL4vPnO/X98zhtlKTON+m42vFeb1msH3L2L1W4MP3tYLliAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAekPaKkqzm3nGbIAAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEZ0lEQVR4nO3b0VHcQBBFUeHyN87HKZATKRCNUyAfZ+CPdWEM+5aVNNPzuvue8r+lmavWLCwPjy/PG3DNt9UXAF/EAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiOM/v3/+Wn0JRogDEnH8cxkbDI83xAGJOP56PzAYHhfEAYk4to1RIRDHdeSyEQduIA45JBgexAGpexyMhxu6x3Fb83Rax9F877/UOo57dA6IOCD1jeP+kdB2ePSNA19qGkfbYbBL0zj26hlTxzh67vQBHeM4pmFSxAGpXRwNB8Bh7eI4o1tYveLotrsn9YrjvFZ5NYqj1b4O0SgO7NUljoFjo88E6hIHDiCOI5oMjxZxNNnL4VrEgWPqxzFpbHSYRvXjwGHF45j6fJcfHsXjwBnEcUrt4VE5jto7F6ByHDipbBxhY6PwfCobB86rGUfw01x1eNSMA0N8X30Bu3k+pvdc1Y/Xp4ArGcgrDs+NHyVdQHFx1N74UawCGhMHGx8pLKAxB1KrYYhR2zHs0wp9mBi4ESM/ytLHcmO3YPCB9HJxHEHizXgyp/wQjBESbNKCz/oJKX2EmbfUE398Th8Bpi7y3N+t0MdUs5d3+i/e6GOSgIWN+PE5H2HGCnve4n5lzwgZInIZQ7/PQR8nBS9g9Jd96OOw+KVb8E0w+jhgyaKt+ZogfeyyarmWfROMjzD3WPsULf6CMSPkhuWLs/7b58uXwJPDsqyPY/NYCCsmC2IRx2azHA58lsIljs1pURayWgSvv1vp/BHGKosLo8nxxnCZZvO8Zcc4NtfFmsT2Zk3j2IyXbCzn2/SNY/NeuCHMb9A6js1++c7wvzWvTytX1fsI45/FhfvkeJNlQb+U6EbSxLGlWlYl1y1kimPLtrgfpLv4ZHEgEnFAShZH6s8s6S4+WRyIRByQiANSpjjSvbM/y3ULmeJAMOKARByQ0sSR6219Q6IbSRMH4hEHJOKAlCOORO/pe2S5nRxxYAnigEQckIgDUoI4shzfdklxUwniwCrEAYk4ILnHEflu/vH6dPkX89/5Hzvc44jxoYl0f300CXFcTyFyhNhK8Ff283y5/fX+wH+Xh8eX59XXIM3blQNTYdLFOM+ndq+Vw+8L512cpFccJze420Gky5lj4Kb2OYjUnxyTHvcOI8T3QHr+0YzZvyzXeUDZyRG24oUPIgXPHEu2quRBpNTkWP4QFxshpmeOvY+g265kv/6LCpPDcGWXz7AhcsdhvgfO13aPrAfSLOue+qDqeOa4vZRZsvgs3X0le60YruD90l18mtdKupW9KtdbJkEcNbJ4L0sidmeO90tWL4vPnO/X98zhtlKTON+m42vFeb1msH3L2L1W4MP3tYLliAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAekPaKkqzm3nGbIAAAAASUVORK5CYII=">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حديقة المعلمة هند</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Baloo+Bhaijaan+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6dc;--card:#fff;--ink:#123f55;--a:#0e8f7e;--b:#ffb627;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f2230;--card:#1c3a4d;--ink:#eef8ff;--a:#3cc7b2;--b:#ffc44d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px 'Baloo Bhaijaan 2',Tahoma,sans-serif}
+main{max-width:720px;margin:auto;padding:14px;text-align:center}
+h1{margin:6px 0;font-weight:800}
+button,select{font:inherit;border:0;border-radius:16px;padding:10px 16px;background:var(--card);color:var(--ink);box-shadow:0 4px 0 #0003;cursor:pointer}
+button:active{transform:translateY(3px);box-shadow:none}
+button:disabled{opacity:.4}
+.on,.go{background:var(--a);color:var(--card);font-weight:800}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0}
+#games{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:10px}
+#games b{display:block;font-size:40px}
+canvas{width:100%;border-radius:22px;display:block}
+#aya{font:27px/2.3 'Amiri Quran',serif;background:var(--card);border-radius:22px;padding:12px;margin:10px 0;max-height:36vh;overflow:auto}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#confetti i{position:absolute;top:-30px;font-style:normal;font-size:26px;animation:fall 2.5s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(500deg)}}
+#big{position:fixed;inset:25vh 4vw;z-index:5;display:none;flex-direction:column;align-items:center;justify-content:center;border-radius:36px;background:var(--card);border:8px solid var(--b);box-shadow:0 0 0 100vmax #0007}
+#big.show{display:flex;animation:pop .5s}
+#big span{font-size:min(24vh,38vw);line-height:1.2}
+#big b{font-size:min(9vw,52px);color:var(--a)}
+#confetti{z-index:6}
+@keyframes pop{from{transform:scale(.2)}70%{transform:scale(1.08)}}
+#big svg{height:22vh;max-width:70%;animation:jump .6s ease-in-out 5}
+#big span{font-size:min(7vh,12vw)!important}
+@keyframes jump{50%{transform:translateY(-3vh) rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){#big,#big svg{animation:none!important}}
+#big{background:transparent!important;border:0!important;box-shadow:none!important}
+#big b{color:#fff;-webkit-text-stroke:8px #0b5c51;paint-order:stroke fill}
+</style>
+</head>
+<body>
+<main>
+<section id="home">
+<h1>🌙 حديقة المعلمة هند 🌙</h1>
+<div class="row">
+<label>السورة <select id="sura"></select></label>
+<label>من آية <select id="from"></select></label>
+<label>إلى <select id="to"></select></label>
+</div>
+<div class="row">
+<label>تكرار الآية <select id="rep"></select></label>
+<label>تكرار الربط <select id="link"></select></label>
+</div>
+<div class="row">
+<button id="m1" class="on">🔊 أردد مع الشيخ</button>
+<button id="m2">🧒 أردد مع نفسي</button>
+<button id="m3">🔇 إلغاء صوت الشيخ</button>
+</div>
+<p id="note">جاري تحميل السور…</p>
+<div id="games"></div>
+</section>
+<section id="play" hidden>
+<div class="row"><button id="back">رجوع</button><b id="head"></b></div>
+<canvas id="cv" width="600" height="380"></canvas>
+<div id="aya"></div>
+<p id="msg" role="status"></p>
+<div class="row">
+<button id="hear">🔊 اسمع</button>
+<button id="said" class="go">رددت ✅</button>
+</div>
+</section>
+<div class="row"><button id="girls" class="on">👧 تشجيع البنات</button><button id="boys">👦 تشجيع الأولاد</button></div>
+<div class="row" id="cheers"></div>
+<div class="row"><button id="focus">👀 ركّز</button><button id="retry">🔁 حاول مرة أخرى</button><button id="tap">🪄 العصا</button></div>
+<button id="rec">🎙️ سجّل أصوات التشجيع</button>
+<div class="row"><label>📁 ملف صوت للعبارة <select id="which"></select></label><input type="file" id="up" accept="audio/*"></div>
+<div class="row"><label>🏁 صوت نهاية الترديد <input type="file" id="upend" accept="audio/*"></label></div>
+<p id="recmsg" role="status"></p>
+</main>
+<div id="big" role="status"><svg id="stick" viewBox="0 0 200 200" style="display:none" aria-hidden="true"><path d="M30 40 150 150" stroke="#a8692f" stroke-width="16" stroke-linecap="round"/><path d="M20 178H190" stroke="#6d4c41" stroke-width="10"/><path d="M165 140l20-12M170 160h24M150 128l8-22" stroke="#ffb627" stroke-width="7" stroke-linecap="round"/></svg><svg id="star" viewBox="0 0 200 200" aria-hidden="true">
+<path d="M100 8 126 66 190 73 142 116 156 180 100 147 44 180 58 116 10 73 74 66Z" fill="#ffc933" stroke="#ffc933" stroke-width="14" stroke-linejoin="round"/>
+<circle cx="80" cy="96" r="9" fill="#3b2a1a"/><circle cx="120" cy="96" r="9" fill="#3b2a1a"/><circle cx="83" cy="93" r="3" fill="#fff"/><circle cx="123" cy="93" r="3" fill="#fff"/>
+<circle cx="64" cy="114" r="9" fill="#ff7b8a"/><circle cx="136" cy="114" r="9" fill="#ff7b8a"/>
+<path d="M80 115Q100 148 120 115Z" fill="#8a2f2f"/></svg><span></span><b></b></div>
+<div id="confetti"></div>
+<script>
+const $=id=>document.getElementById(id),API='https://api.alquran.cloud/v1/surah';
+const G=[['🌷','حديقة الأزهار'],['🕌','بناء المسجد'],['🏮','فوانيس النور'],['⭐','نجوم السماء'],['🍎','شجرة الثمار'],['🐠','حوض السمك'],['🎈','البالونات'],['🚂','قطار الحسنات'],['🦋','فراشات الربيع'],['🍯','خلية العسل']];
+const C=['#ff5d8f','#ffb627','#8e6cef','#ff7043','#29b6f6','#66bb6a'];
+let surahs=[],ayahs=[],mode=0,game=0,steps=[],s=0,r=0,n=0,got=0,done=0,total=1,token=0,wins={};
+const audio=new Audio();
+try{wins=JSON.parse(localStorage.getItem('wins'))||{}}catch(e){}
+
+/* الأصوات */
+let ac;
+function ctx(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();return ac}
+function tone(f,t,d=.25){const a=ctx(),o=a.createOscillator(),g=a.createGain(),w=a.currentTime+t;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.25,w);g.gain.exponentialRampToValueAtTime(.001,w+d);o.connect(g).connect(a.destination);o.start(w);o.stop(w+d)}
+function clap(){const a=ctx(),len=Math.ceil(a.sampleRate*.03),buf=a.createBuffer(1,len,a.sampleRate),x=buf.getChannelData(0);for(let k=0;k<len;k++)x[k]=(Math.random()*2-1)*Math.exp(-6*k/len);
+for(let k=0;k<260;k++){const t=Math.random()*3,q=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();q.buffer=buf;q.playbackRate.value=.6+Math.random()*.8;f.type='bandpass';f.frequency.value=800+Math.random()*1800;f.Q.value=1.2;g.gain.value=(.15+Math.random()*.35)*Math.min(1,t*3+.2,(3-t)*1.2);q.connect(f).connect(g).connect(a.destination);q.start(a.currentTime+t)}}
+const fanfare=()=>[523,659,784,1047,784,1047].forEach((f,k)=>tone(f,k*.14,.35));
+let arVoice;
+function say(t,after){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';const ar=speechSynthesis.getVoices().filter(v=>v.lang.startsWith('ar'));arVoice=ar.find(v=>/natural|neural|online|enhanced|premium/i.test(v.name))||ar.find(v=>/google/i.test(v.name))||ar[0];if(arVoice)u.voice=arVoice;u.rate=1.05;u.pitch=1.4;u.volume=1;u.onend=after||null;speechSynthesis.cancel();speechSynthesis.speak(u)}
+function party(e){for(let k=0;k<35;k++){const i=document.createElement('i');i.textContent=e[k%e.length];i.style.left=Math.random()*100+'%';i.style.animationDelay=Math.random()+'s';$('confetti').append(i);setTimeout(()=>i.remove(),3800)}}
+/* صوت مختلف لكل زر */
+function wave(f1,f2,t,d,type='sine',v=.2){const a=ctx(),o=a.createOscillator(),g=a.createGain(),w=a.currentTime+t;o.type=type;o.frequency.setValueAtTime(f1,w);o.frequency.exponentialRampToValueAtTime(f2,w+d);g.gain.setValueAtTime(.001,w);g.gain.exponentialRampToValueAtTime(v,w+.02);g.gain.exponentialRampToValueAtTime(.001,w+d);o.connect(g).connect(a.destination);o.start(w);o.stop(w+d)}
+function noise(t,d,f1,f2=f1,v=.4){const a=ctx(),len=Math.ceil(a.sampleRate*d),buf=a.createBuffer(1,len,a.sampleRate),x=buf.getChannelData(0),w=a.currentTime+t;for(let k=0;k<len;k++)x[k]=Math.random()*2-1;const q=a.createBufferSource(),fl=a.createBiquadFilter(),g=a.createGain();q.buffer=buf;fl.type='bandpass';fl.frequency.setValueAtTime(f1,w);fl.frequency.exponentialRampToValueAtTime(f2,w+d);g.gain.setValueAtTime(.001,w);g.gain.exponentialRampToValueAtTime(v,w+d*.2);g.gain.exponentialRampToValueAtTime(.001,w+d);q.connect(fl).connect(g).connect(a.destination);q.start(w)}
+const notes=(list,gap,d,type,v)=>list.forEach((f,k)=>wave(f,f,k*gap,d,type,v));
+const many=(n,fn)=>{for(let k=0;k<n;k++)fn(k)};
+const FX=[
+ ()=>notes([523,659,784,1047],.13,.4,'triangle'), // نغمة نجاح
+ ()=>notes([1319,1568,2093,1760,2637],.12,.8,'sine'), // أجراس
+ clap, // تصفيق
+ ()=>many(5,k=>{wave(400,1600,k*.35,.3);noise(k*.35+.3,.5,1500,200)}), // ألعاب نارية
+ ()=>{many(20,k=>noise(k*.05,.05,180,120,.8));noise(1,.8,5000,3000)}, // طبول
+ ()=>notes([392,523,659,523,659,784,1047],.18,.3,'square',.08), // بوق ملكي
+ ()=>{notes([523,523,523,698,880],.16,.35,'sawtooth',.1);noise(.6,1.6,900,1500)}, // هتاف الأبطال
+ ()=>notes([262,330,392,494,587,659,784,988],.09,.9,'sine',.15), // قيثارة
+ ()=>many(12,k=>wave(600+k*150,900+k*150,k*.08,.12)), // قوس قزح
+ ()=>{noise(0,1.8,150,4000);wave(100,1200,0,1.8,'sawtooth',.08)}, // صاروخ
+ ()=>{notes([784,784,784,1047],.2,.3,'square',.08);clap()}, // ميدالية
+ ()=>notes([659,587,523,587,659,784],.25,.6,'triangle'), // لحن هادئ
+ ()=>{wave(300,500,0,.3);wave(400,700,.35,.4)}, // تشجيع لطيف
+ ()=>many(10,k=>{const t=k*.13+Math.random()*.08;wave(900,150,t,.08,'sine',.4);noise(t,.04,2500)}) // فرقعة بالونات
+];
+/* صوت البوسة */
+function kiss(){noise(0,.18,900,3500,.7);wave(500,1800,0,.16,'sine',.15);noise(.19,.06,4000,2000,1)}
+const ICON=['🌟','🤲','👏','🎉','💪','👑','🏆','💖','🌈','🚀','🥇','🌹','😊','🎈','😘'];
+const TXT={
+ girls:['مُمْتَازَةٌ!','مَا شَاءَ اللَّهُ عَلَيْكِ!','صَفِّقُوا لِلْبَطَلَةِ!','أَلْفُ مَبْرُوكٍ!','أَحْسَنْتِ!','يَا أَمِيرَةَ الْقُرْآنِ!','أَنْتِ بَطَلَةٌ!','بَارَكَ اللَّهُ فِيكِ!','رَائِعَةٌ!','إِلَى الْأَمَامِ يَا نَجْمَةُ!','أَنْتِ الْأُولَى!','جَزَاكِ اللَّهُ خَيْرًا!','حَاوِلِي مَرَّةً أُخْرَى!','فَرْحَانِينَ بِيكِي!','بِرَافُو عَلَيْكِ، تِسْتَاهْلِي بُوسَة!'],
+ boys:['مُمْتَازٌ!','مَا شَاءَ اللَّهُ عَلَيْكَ!','صَفِّقُوا لِلْبَطَلِ!','أَلْفُ مَبْرُوكٍ!','أَحْسَنْتَ!','يَا فَارِسَ الْقُرْآنِ!','أَنْتَ بَطَلٌ!','بَارَكَ اللَّهُ فِيكَ!','رَائِعٌ!','إِلَى الْأَمَامِ يَا نَجْمُ!','أَنْتَ الْأَوَّلُ!','جَزَاكَ اللَّهُ خَيْرًا!','حَاوِلْ مَرَّةً أُخْرَى!','فَرْحَانِينَ بِيكَ!','بِرَافُو عَلَيْكَ، تِسْتَاهِلْ بُوسَة!']};
+let gender='girls';
+let voices={},recording=false,rec=null,hide,talk,player=new Audio();
+try{voices=JSON.parse(localStorage.getItem('voices'))||{}}catch(e){}
+function cheer(k){
+  const e=ICON[k],t=TXT[gender][k];
+  $('big').querySelector('span').textContent=e+' 🎈✨';$('big').querySelector('b').textContent=t;
+  $('big').classList.remove('show');void $('big').offsetWidth;$('big').classList.add('show');
+  clearTimeout(hide);hide=setTimeout(()=>$('big').classList.remove('show'),3000);
+  $('star').style.display='';$('stick').style.display='none';
+  party([e,'🎉','🎊','⭐','👏']);
+  k==14?notes([784,988,1175,1568],.1,.35,'triangle'):FX[k]();
+  player.pause();if(window.speechSynthesis)speechSynthesis.cancel();
+  clearTimeout(talk);talk=setTimeout(()=>{const after=k==14?kiss:null;player.onended=after;
+    if(voices[t]){player.src=voices[t];player.play().catch(()=>say(t,after))}else say(t,after);if(k==14){clearTimeout(hide);hide=setTimeout(()=>$('big').classList.remove('show'),5000)}},900);
+}
+async function record(k){
+  if(rec){rec.stop();return}
+  try{
+    const stream=await navigator.mediaDevices.getUserMedia({audio:true}),parts=[];
+    rec=new MediaRecorder(stream);
+    rec.ondataavailable=e=>parts.push(e.data);
+    rec.onstop=()=>{
+      stream.getTracks().forEach(x=>x.stop());
+      const f=new FileReader();
+      f.onload=()=>{voices[TXT[gender][k]]=f.result;try{localStorage.setItem('voices',JSON.stringify(voices));$('recmsg').textContent='تم الحفظ ✅'}catch(e){$('recmsg').textContent='الصوت محفوظ حتى إغلاق الصفحة فقط'}};
+      f.readAsDataURL(new Blob(parts,{type:rec.mimeType}));rec=null;
+    };
+    rec.start();$('recmsg').textContent=`🔴 قولي «${TXT[gender][k]}» ثم اضغطي أي زر تشجيع للإيقاف`;
+  }catch(e){rec=null;$('recmsg').textContent='تعذر فتح الميكروفون في هذا المتصفح'}
+}
+function buttons(){$('cheers').replaceChildren(...ICON.map((e,k)=>{if(k==12)return '';const x=document.createElement('button');x.textContent=e+' '+TXT[gender][k];x.onclick=()=>recording?record(k):cheer(k);return x}).filter(Boolean))}
+['girls','boys'].forEach(g=>$(g).onclick=()=>{if(rec)return;gender=g;['girls','boys'].forEach(y=>$(y).classList.toggle('on',y==g));buttons()});
+function fill(){$('which').replaceChildren(...TXT[gender].filter((x,k)=>k!=12).map(x=>new Option(x,x)))}
+['girls','boys'].forEach(g=>$(g).addEventListener('click',fill));
+$('up').onchange=()=>{
+  const file=$('up').files[0],key=$('which').value;if(!file)return;
+  const f=new FileReader();
+  f.onload=()=>{voices[key]=f.result;$('up').value='';
+    try{localStorage.setItem('voices',JSON.stringify(voices));$('recmsg').textContent='تم حفظ الصوت لعبارة «'+key+'» ✅'}
+    catch(e){$('recmsg').textContent='الملف كبير: سيعمل حتى إغلاق الصفحة فقط'}};
+  f.readAsDataURL(file);
+};
+$('upend').onchange=()=>{
+  const file=$('upend').files[0],key='end_'+gender;if(!file)return;
+  const f=new FileReader();
+  f.onload=()=>{voices[key]=f.result;$('upend').value='';
+    const who=key=='end_girls'?'البنات':'الأولاد';
+    try{localStorage.setItem('voices',JSON.stringify(voices));$('recmsg').textContent='تم حفظ صوت النهاية لتشجيع '+who+' ✅'}
+    catch(e){$('recmsg').textContent='الملف كبير: سيعمل حتى إغلاق الصفحة فقط'}};
+  f.readAsDataURL(file);
+};
+fill();
+buttons();
+/* تنبيه بدون نجمة */
+function alertUp(icon,text,sound,stick){
+  clearTimeout(talk);clearTimeout(hide);player.pause();if(window.speechSynthesis)speechSynthesis.cancel();
+  $('star').style.display='none';$('stick').style.display=stick?'':'none';
+  $('big').querySelector('span').textContent=icon;$('big').querySelector('b').textContent=text;
+  $('big').classList.remove('show');void $('big').offsetWidth;$('big').classList.add('show');
+  sound();if(text)talk=setTimeout(()=>say(text),600);hide=setTimeout(()=>$('big').classList.remove('show'),2200);
+}
+$('focus').onclick=()=>alertUp('👀',gender=='girls'?'رَكِّزِي مَعِي':'رَكِّزْ مَعِي',()=>notes([880,880],.22,.18,'sine',.3));
+$('retry').onclick=()=>alertUp('🔁',TXT[gender][12],()=>notes([392,523],.25,.4,'triangle',.3));
+$('tap').onclick=()=>alertUp('','',()=>[0,.22,.44].forEach(t=>{noise(t,.05,1800,900,1);wave(320,180,t,.08,'square',.25)}),true);
+/* سقفة بدون كلام */
+function applause(){
+  clearTimeout(talk);clearTimeout(hide);player.pause();if(window.speechSynthesis)speechSynthesis.cancel();
+  $('big').querySelector('span').textContent='👏👏👏';$('big').querySelector('b').textContent='';
+  $('star').style.display='';$('stick').style.display='none';
+  $('big').classList.add('show');clap();party(['👏','🎉','⭐']);
+  hide=setTimeout(()=>$('big').classList.remove('show'),2000);
+}
+$('big').onclick=()=>$('big').classList.remove('show');
+$('rec').onclick=()=>{if(rec)rec.stop();recording=!recording;$('rec').classList.toggle('on',recording);$('recmsg').textContent=recording?'اضغطي على الزر الذي تريدين تسجيل صوته':''};
+
+/* الرسم */
+const c=$('cv').getContext('2d');
+const box=(x,y,w,h,f)=>{c.fillStyle=f;c.fillRect(x,y,w,h)};
+const dot=(x,y,r,f,ry=r)=>{c.fillStyle=f;c.beginPath();c.ellipse(x,y,r,ry,0,0,7);c.fill()};
+const poly=(p,f)=>{c.fillStyle=f;c.beginPath();p.forEach(([x,y],k)=>k?c.lineTo(x,y):c.moveTo(x,y));c.fill()};
+const sky=(a,b)=>{const g=c.createLinearGradient(0,0,0,380);g.addColorStop(0,a);g.addColorStop(1,b);box(0,0,600,380,g)};
+let endAt=0,lastGot=0,popAt=0;
+function txt(s,x,y,size,col='#123f55'){c.fillStyle=col;c.font=`800 ${size}px 'Baloo Bhaijaan 2',sans-serif`;c.textAlign='center';c.fillText(s,x,y)}
+function face(x,y,z){[-1,1].forEach(d=>{dot(x+d*z*.35,y-z*.15,z*.13,'#222');dot(x+d*z*.39,y-z*.2,z*.045,'#fff');dot(x+d*z*.55,y+z*.2,z*.13,'#ff7b8a')});c.strokeStyle='#7a1f1f';c.lineWidth=z*.09;c.beginPath();c.arc(x,y+z*.1,z*.3,.25,2.9);c.stroke()}
+const HINT=['من سيزور الحديقة؟','من سيضيء فوق المسجد؟','من سيأتي مع الفوانيس؟','من يختبئ بين النجوم؟','من سيزور الشجرة؟','من يسبح إليك؟','ماذا تحمل البالونات؟','من يقود القطار؟','من ملكة الفراشات؟','من سيأتي للعسل؟'];
+function surprise(t){
+  const q=Math.min(1,(t-endAt)/1800),x=-90+390*q,y=170+Math.sin(t/250)*14,f=Math.sin(t/60)*12,z=62;
+  if(game==9){dot(x-30,y-65+f,32,'#e3f6ffdd',45);dot(x+30,y-65-f,32,'#e3f6ffdd',45);dot(x,y,85,'#ffd43b',65);box(x+38,y-55,14,110,'#3b2a1a');box(x+62,y-42,12,84,'#3b2a1a');face(x-12,y,55)}
+  else if(game==5){poly([[x+70,y],[x+140,y-50],[x+140,y+50]],'#3b82c4');dot(x,y,95,'#4ea8de',65);face(x-15,y,z)}
+  else if(game==4){dot(x,y,65,'#29b6f6');dot(x+40,y+10+f,38,'#0288d1',18);poly([[x-60,y],[x-95,y+12],[x-60,y+24]],'#ff9800');face(x-5,y,55)}
+  else if(game==8){[-1,1].forEach(d=>{dot(x+d*(75+f),y-30,65,'#ec407a',55);dot(x+d*(60+f),y+45,45,'#ffca28')});dot(x,y,45,'#ffe0b2',75);face(x,y-10,42)}
+  else if(game==6){box(x-60,y,120,85,'#e53935');box(x-9,y,18,85,'#ffd43b');box(x-68,y-25,136,25,'#c62828');dot(x,y-70,48,'#ffd43b');face(x,y-70,44)}
+  else if(game==7){box(x-70,y-40,140,95,'#e53935');box(x-55,y-90,70,50,'#1565c0');box(x+30,y-80,24,40,'#333');[-42,42].forEach(d=>dot(x+d,y+60,24,'#333'));dot(x+42+f,y-105,18,'#fff');face(x,y+5,52)}
+  else if(game==2||game==3||game==1){dot(x,y,85,'#ffe57f');face(x,y,75);txt('✨',x-105,y-50,44);txt('✨',x+105,y+30,44)}
+  else{for(let p=0;p<10;p++)dot(x+Math.cos(p*.628+t/900)*85,y+Math.sin(p*.628+t/900)*85,30,'#ff9800');dot(x,y,75,'#ffd93b');face(x,y,70)}
+  if(q==1){box(150,295,300,55,'#fff');txt('ما شاء الله! أنا فخور بك 💛',300,332,24)}
+}
+function draw(t){
+  requestAnimationFrame(draw);
+  if($('play').hidden||!n)return;
+  if(got>lastGot){lastGot=got;popAt=t}
+  scene(t);
+  c.textAlign='start';
+  if(got>=n){if(!endAt){endAt=t;const me=token;setTimeout(()=>{if(me!==token||!window.speechSynthesis)return;
+    const k='end_'+gender,talkEnd=()=>say(gender=='girls'?'مَا شَاءَ اللَّهُ! أَنْتِ بَطَلَةٌ! أَنَا فَخُورٌ بِكِ!':'مَا شَاءَ اللَّهُ! أَنْتَ بَطَلٌ! أَنَا فَخُورٌ بِكَ!');
+    if(voices[k]){player.onended=null;player.src=voices[k];player.play().catch(talkEnd)}else talkEnd()},3200)}surprise(t);return}
+  box(100,8,400,16,'#ffffffaa');box(500-400*got/n,8,400*got/n,16,'#ff9800');txt('🎁',75,27,28);
+  txt(got>n*.75?'المفاجأة قربت جدًا! 🤩':HINT[game],300,372,20,game==2||game==3||game==5?'#fff':'#123f55');
+}
+function scene(t){
+  const night=game==2||game==3;
+  if(game==5)sky('#7fd8f7','#05517a');else if(night)sky('#0b1440','#40356e');else sky('#8fd3ff','#fdf3d0');
+  if(!night&&game!=5){dot(530,55,32,'#ffd93b');dot(120,60,45,'#fff',18);dot(155,52,30,'#fff',22);dot(300,460,460,'#7cc86a',180)}
+  if(game==5)box(0,345,600,35,'#e9cf8f');
+  if(game==1){mosque();return}
+  if(game==4){box(275,200,50,170,'#8a5a32');[[300,150,150],[180,190,100],[420,190,100]].forEach(([x,y,z])=>dot(x,y,z,'#3f9b4f'))}
+  const cols=Math.ceil(Math.sqrt(n*2)),rows=Math.ceil(n/cols),w=540/cols,top=game==4?90:game==0?190:60,h=(game==4?180:game==0?170:270)/rows,z=Math.min(w,h,90)/2.4;
+  for(let k=0;k<n;k++){
+    if(k==got-1&&t-popAt<900){const q=(t-popAt)/900;for(let p=0;p<6;p++)txt('✨',30+w*(k%cols+.5)+Math.cos(p)*q*45,top+h*(Math.floor(k/cols)+.5)+Math.sin(p*1.047)*q*45,18,'#fff')}
+    const on=k<got,col=C[k%6],sway=Math.sin(t/500+k)*z*.12;
+    let x=30+w*(k%cols+.5),y=top+h*(Math.floor(k/cols)+.5);
+    if(game==0){box(x-1.5,y,3,z*1.3,'#2e7d32');if(on){for(let p=0;p<6;p++)dot(x+sway+Math.cos(p)*z*.55,y+Math.sin(p*1.047)*z*.55,z*.42,col);dot(x+sway,y,z*.35,'#ffe14d')}else dot(x,y,z*.3,'#2e7d32',z*.45)}
+    else if(game==2){box(x-1,y-z*1.6,2,z*.8,'#c9a227');if(on){c.shadowColor='#ffd54f';c.shadowBlur=25}poly([[x,y-z],[x+z*.8,y-z*.3],[x+z*.5,y+z],[x-z*.5,y+z],[x-z*.8,y-z*.3]],on?col:'#4a4a66');dot(x,y+z*.15,z*.28,on?'#fff6b0':'#33334d',z*.5);box(x-z*.6,y+z,z*1.2,z*.2,'#c9a227')}
+    else if(game==3){const q=on?z*(1+Math.sin(t/300+k)*.1):z*.35;poly([...Array(10)].map((_,p)=>{const a=p*Math.PI/5-Math.PI/2,d=p%2?q*.45:q;return[x+Math.cos(a)*d,y+Math.sin(a)*d]}),on?'#ffe566':'#8d8ac0')}
+    else if(game==4){if(on){dot(x,y+sway,z*.75,k%2?'#e53935':'#ff9800');dot(x-z*.2,y-z*.2+sway,z*.2,'#fff8')}else dot(x,y,z*.3,'#a5d66f')}
+    else if(game==5){if(on){x+=Math.sin(t/700+k)*z*.4;dot(x,y,z,col,z*.6);poly([[x+z*.8,y],[x+z*1.5,y-z*.6],[x+z*1.5,y+z*.6]],col);dot(x-z*.5,y-z*.1,z*.15,'#000')}else dot(x,y,z*.25,'#ffffff55')}
+    else if(game==6){if(on){y+=sway*2;box(x,y+z,1,z,'#555');dot(x,y,z*.8,col,z);dot(x-z*.25,y-z*.35,z*.18,'#fff9')}else dot(x,y+z,z*.25,'#0002')}
+    else if(game==7){box(x-z*1.1,y+z*.6,z*2.2,3,'#6d4c41');if(on){box(x-z,y-z*.6,z*2,z*1.1,col);box(x-z*.6,y-z*.35,z*.5,z*.5,'#fff');box(x+z*.15,y-z*.35,z*.5,z*.5,'#fff');dot(x-z*.55,y+z*.55,z*.25,'#333');dot(x+z*.55,y+z*.55,z*.25,'#333')}}
+    else if(game==8){if(on){const f=.55+Math.abs(Math.sin(t/200+k))*.45;y+=sway*2;[-1,1].forEach(d=>{dot(x+d*z*.55*f,y-z*.25,z*.6*f,col,z*.6);dot(x+d*z*.4*f,y+z*.45,z*.4*f,'#ffd54f',z*.4)});dot(x,y,z*.13,'#4e342e',z*.75)}else dot(x,y,z*.2,'#2e7d3288')}
+    else{poly([...Array(6)].map((_,p)=>[x+Math.cos(p*1.047)*z*1.05,y+Math.sin(p*1.047)*z*1.05]),on?'#f59f00':'#fff3c4');if(on)dot(x,y,z*.55,'#ffd43b')}
+  }
+}
+function mosque(){
+  const rows=Math.ceil(n/Math.ceil(Math.sqrt(n*3))),cols=Math.ceil(n/rows),w=300/cols,h=130/rows,p=got/n;
+  box(150,210,300,130,'#00000014');
+  for(let k=0;k<got;k++){const y=340-h*(Math.floor(k/cols)+1);box(150+w*(k%cols),y,w-1,h-1,k%2?'#f3d9a4':'#e8c583')}
+  if(p>=.25)[95,475].forEach(x=>{box(x,120,30,220,'#f3d9a4');box(x-6,160,42,10,'#c99a4e')});
+  if(p>=.5)[95,475].forEach(x=>poly([[x-4,120],[x+15,65],[x+34,120]],'#0e8f7e'));
+  if(p>=.75){c.fillStyle='#0e8f7e';c.beginPath();c.arc(300,210,90,Math.PI,0);c.fill();box(297,90,6,32,'#ffb627')}
+  if(p>=1){dot(300,82,14,'#ffb627');dot(307,78,12,'#8fd3ff');dot(300,285,32,'#7a4a21');box(268,285,64,55,'#7a4a21');[195,405].forEach(x=>{dot(x,260,18,'#4fc3f7');box(x-18,260,36,35,'#4fc3f7')})}
+}
+requestAnimationFrame(draw);
+
+/* اللعب */
+const opt=(el,a,b,v)=>{el.replaceChildren(...Array.from({length:b-a+1},(_,k)=>new Option(a+k,a+k)));el.value=v};
+opt($('rep'),1,10,3);opt($('link'),0,5,1);
+const count=()=>{const m=surahs[$('sura').value-1].numberOfAyahs;opt($('from'),1,m,1);opt($('to'),1,m,m)};
+$('sura').onchange=count;
+$('from').onchange=()=>{if(+$('to').value<+$('from').value)$('to').value=$('from').value};
+const modes=[$('m1'),$('m2'),$('m3')];
+modes.forEach((x,k)=>x.onclick=()=>{mode=k;modes.forEach((y,j)=>y.classList.toggle('on',j==k))});
+function cards(){$('games').replaceChildren(...G.map(([e,name],k)=>{const b=document.createElement('button');b.innerHTML=`<b>${e}</b>${name}<br><small>اكتملت ${wins[k]||0}</small>`;b.onclick=()=>start(k);return b}))}
+function stop(){token++;audio.onended=null;audio.pause()}
+async function start(k){
+  if(!surahs.length)return;
+  stop();const me=token,a=+$('from').value,b=Math.max(a,+$('to').value);
+  $('note').textContent='جاري تحميل الآيات…';
+  try{const d=await (await fetch(`${API}/${$('sura').value}/ar.husary`)).json();if(me!==token)return;ayahs=d.data.ayahs.slice(a-1,b)}
+  catch(e){$('note').textContent='تعذر التحميل، تأكد من الإنترنت.';return}
+  $('note').textContent='';game=k;got=0;done=0;endAt=0;lastGot=0;s=0;r=0;steps=[];
+  ayahs.forEach((x,i)=>{steps.push({list:[x],times:+$('rep').value,reward:true});if(i&&+$('link').value)steps.push({list:ayahs.slice(0,i+1),times:+$('link').value})});
+  total=steps.reduce((m,x)=>m+x.times,0);n=Math.min(total,300);
+  $('home').hidden=true;$('play').hidden=false;$('head').textContent=G[k][0]+' '+G[k][1];
+  show();
+}
+function show(){
+  const st=steps[s];
+  $('aya').textContent=st.list.map(x=>`${x.text} ﴿${x.numberInSurah.toLocaleString('ar-EG')}﴾`).join(' ');
+  $('msg').textContent=`${st.reward?'ردد الآية':'🔗 اربط الآيات'}: مرة ${r+1} من ${st.times}`;
+  $('said').disabled=false;$('hear').disabled=false;$('hear').hidden=mode==2;
+  if(mode==0)play();
+}
+function play(){
+  stop();const me=token,list=steps[s].list;let k=0;
+  const next=()=>{if(me!==token)return;if(k>=list.length)return;audio.src=list[k++].audio;audio.play().catch(()=>{})};
+  audio.onended=next;next();
+}
+$('hear').onclick=play;
+$('said').onclick=()=>{
+  stop();tone(880,0);
+  const st=steps[s],me=token;
+  got=Math.floor(++done*n/total);
+  if(++r<st.times){show();return}
+  r=0;party([G[game][0]]);
+  if(++s<steps.length){show();return}
+  applause();$('cv').scrollIntoView({behavior:'smooth'});
+  wins[game]=(wins[game]||0)+1;try{localStorage.setItem('wins',JSON.stringify(wins))}catch(e){}
+  $('said').disabled=$('hear').disabled=true;$('msg').textContent='ما شاء الله! أكملت اللعبة 🎉';
+  
+};
+$('back').onclick=()=>{stop();$('play').hidden=true;$('home').hidden=false;cards()};
+cards();
+fetch(API).then(x=>x.json()).then(x=>{surahs=x.data;$('sura').replaceChildren(...surahs.map(u=>new Option(u.number+' - '+u.name,u.number)));count();$('note').textContent='اختر لعبة وابدأ'})
+  .catch(()=>$('note').textContent='تعذر تحميل السور. افتح الملف في المتصفح مع الإنترنت.');
+</script>
+</body>
+</html>
